@@ -1,0 +1,6 @@
+@EFCorePipeline_HostAddress = http://localhost:5252
+
+GET {{EFCorePipeline_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

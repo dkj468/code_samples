@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "8nsTenoGCGprDuv57i16mBC802LfF0BFhOBZn3HRUbM=",
+  "Source": "NutriFacts",
+  "BasePath": "_content/NutriFacts",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

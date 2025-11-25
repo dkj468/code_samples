@@ -1,0 +1,57 @@
+using System.Threading;
+using System.Threading.Tasks;
+using Application.Core;
+using Application.Interface;
+using Domain;
+using FluentValidation;
+using MediatR;
+using Microsoft.EntityFrameworkCore;
+using Persistence;
+
+namespace Application.Activities
+{
+
+    public class Create {
+
+        public class Command : IRequest<Result<Unit>> {
+            public Activity activity;
+        }
+
+        public class CommandValidator: AbstractValidator<Command> {
+            public CommandValidator()
+            {
+                RuleFor(x => x.activity).SetValidator(new ActivityValidator());
+            }
+        }
+
+        public class Handler : IRequestHandler<Command, Result<Unit>>
+        {
+            private readonly DataContext _context;
+            private readonly IUserAccessor _userAccessor;
+            public Handler(DataContext context, IUserAccessor userAccessor)
+            {
+                _userAccessor = userAccessor;
+                _context = context;
+            }
+
+            public async Task<Result<Unit>> Handle(Command request, CancellationToken cancellationToken)
+            {
+                // find user from context
+                var user = await _context.Users.FirstOrDefaultAsync(x => x.UserName == _userAccessor.GetUserName());
+
+                var activityAttendee = new ActivityAteendee {
+                    Activity = request.activity,
+                    AppUser = user,
+                    IsHost = true
+                };
+
+                _context.ActivityAteendees.Add(activityAttendee);
+
+                _context.Activities.Add(request.activity);
+                var result = await _context.SaveChangesAsync() > 0;
+                if(!result) return Result<Unit>.Failure("Failed to create activity");
+                return Result<Unit>.Sucess(Unit.Value);
+            }
+        }
+    }
+}

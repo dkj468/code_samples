@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\learning\\NETCORE\\Reactivity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|c:\\learning\\netcore\\reactivity\\api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|solutionrelative:api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|c:\\learning\\netcore\\reactivity\\api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|solutionrelative:api\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|c:\\learning\\netcore\\reactivity\\application\\activities\\list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|solutionrelative:application\\activities\\list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|c:\\learning\\netcore\\reactivity\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|c:\\learning\\netcore\\reactivity\\api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|solutionrelative:api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|c:\\learning\\netcore\\reactivity\\application\\activities\\activityvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|solutionrelative:application\\activities\\activityvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|c:\\learning\\netcore\\reactivity\\application\\activities\\detail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|solutionrelative:application\\activities\\detail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|c:\\learning\\netcore\\reactivity\\application\\activities\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|solutionrelative:application\\activities\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|c:\\learning\\netcore\\reactivity\\application\\activities\\create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|solutionrelative:application\\activities\\create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|c:\\learning\\netcore\\reactivity\\api\\controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|solutionrelative:api\\controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|c:\\learning\\netcore\\reactivity\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2A6E18BB-A628-4FB5-955C-7888A5173A86}|API\\API.csproj|solutionrelative:api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|c:\\learning\\netcore\\reactivity\\application\\activities\\activitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FDF883D-0C0E-41F4-AFA2-92E1C45BB0EA}|Application\\Application.csproj|solutionrelative:application\\activities\\activitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D858205-55BF-4F4E-8615-24B04DFA14B9}|Persistence\\Persistence.csproj|c:\\learning\\netcore\\reactivity\\persistence\\persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9D858205-55BF-4F4E-8615-24B04DFA14B9}|Persistence\\Persistence.csproj|solutionrelative:persistence\\persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59AE2A42-3809-4641-ADB5-C6B15933011B}|Infrastructure\\Infrastructure.csproj|c:\\learning\\netcore\\reactivity\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59AE2A42-3809-4641-ADB5-C6B15933011B}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65D08CEF-D845-483E-A3C2-0311AE230D8C}|Domain\\Domain.csproj|c:\\learning\\netcore\\reactivity\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{65D08CEF-D845-483E-A3C2-0311AE230D8C}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D858205-55BF-4F4E-8615-24B04DFA14B9}|Persistence\\Persistence.csproj|c:\\learning\\netcore\\reactivity\\persistence\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D858205-55BF-4F4E-8615-24B04DFA14B9}|Persistence\\Persistence.csproj|solutionrelative:persistence\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65D08CEF-D845-483E-A3C2-0311AE230D8C}|Domain\\Domain.csproj|c:\\learning\\netcore\\reactivity\\domain\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65D08CEF-D845-483E-A3C2-0311AE230D8C}|Domain\\Domain.csproj|solutionrelative:domain\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59AE2A42-3809-4641-ADB5-C6B15933011B}|Infrastructure\\Infrastructure.csproj|c:\\learning\\netcore\\reactivity\\infrastructure\\security\\useraccessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59AE2A42-3809-4641-ADB5-C6B15933011B}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\security\\useraccessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59AE2A42-3809-4641-ADB5-C6B15933011B}|Infrastructure\\Infrastructure.csproj|c:\\learning\\netcore\\reactivity\\infrastructure\\security\\hostuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59AE2A42-3809-4641-ADB5-C6B15933011B}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\security\\hostuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "API\\Services\\TokenService.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\API\\Services\\TokenService.cs",
+              "RelativeToolTip": "API\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T17:09:19.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T17:07:37.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActivityValidator.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\ActivityValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Activities\\ActivityValidator.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\ActivityValidator.cs",
+              "RelativeToolTip": "Application\\Activities\\ActivityValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T03:44:29.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Detail.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\Detail.cs",
+              "RelativeDocumentMoniker": "Application\\Activities\\Detail.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\Detail.cs",
+              "RelativeToolTip": "Application\\Activities\\Detail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T03:44:27.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\Delete.cs",
+              "RelativeDocumentMoniker": "Application\\Activities\\Delete.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\Delete.cs",
+              "RelativeToolTip": "Application\\Activities\\Delete.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T03:44:18.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ActivityController.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\API\\Controllers\\ActivityController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ActivityController.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\API\\Controllers\\ActivityController.cs",
+              "RelativeToolTip": "API\\Controllers\\ActivityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T13:34:12.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\API\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\API\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "API\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T13:34:10.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "List.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\List.cs",
+              "RelativeDocumentMoniker": "Application\\Activities\\List.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\List.cs",
+              "RelativeToolTip": "Application\\Activities\\List.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T13:33:58.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\Create.cs",
+              "RelativeDocumentMoniker": "Application\\Activities\\Create.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\Create.cs",
+              "RelativeToolTip": "Application\\Activities\\Create.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T03:04:50.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ActivityDto.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\ActivityDto.cs",
+              "RelativeDocumentMoniker": "Application\\Activities\\ActivityDto.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Application\\Activities\\ActivityDto.cs",
+              "RelativeToolTip": "Application\\Activities\\ActivityDto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T03:04:44.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "API.csproj",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\API\\API.csproj",
+              "RelativeDocumentMoniker": "API\\API.csproj",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\API\\API.csproj",
+              "RelativeToolTip": "API\\API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-28T01:49:34.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-28T01:49:30.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-28T01:49:25.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-28T01:49:24.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Persistence.csproj",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Persistence\\Persistence.csproj",
+              "RelativeDocumentMoniker": "Persistence\\Persistence.csproj",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Persistence\\Persistence.csproj",
+              "RelativeToolTip": "Persistence\\Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-28T01:49:15.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DBContext.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Persistence\\DBContext.cs",
+              "RelativeDocumentMoniker": "Persistence\\DBContext.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Persistence\\DBContext.cs",
+              "RelativeToolTip": "Persistence\\DBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T12:21:43.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Domain\\Activity.cs",
+              "RelativeDocumentMoniker": "Domain\\Activity.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Domain\\Activity.cs",
+              "RelativeToolTip": "Domain\\Activity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T12:21:31.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HostUserHandler.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Infrastructure\\Security\\HostUserHandler.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Security\\HostUserHandler.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Infrastructure\\Security\\HostUserHandler.cs",
+              "RelativeToolTip": "Infrastructure\\Security\\HostUserHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T12:21:05.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserAccessor.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Reactivity\\Infrastructure\\Security\\UserAccessor.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Security\\UserAccessor.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Reactivity\\Infrastructure\\Security\\UserAccessor.cs",
+              "RelativeToolTip": "Infrastructure\\Security\\UserAccessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T12:21:02.456Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\learning\\NETCORE\\DemoBlazor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\components\\filelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:components\\filelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\components\\pages\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:components\\pages\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\client\\fileclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:client\\fileclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\components\\pages\\add.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:components\\pages\\add.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\models\\addciffile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:models\\addciffile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\client\\ciffileclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:client\\ciffileclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|c:\\learning\\netcore\\demoblazor\\demoblazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7A403A72-506E-4D7C-765B-774E6AA9AB2D}|DemoBlazor.csproj|solutionrelative:demoblazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.css",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\Components\\Pages\\Home.css",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.css",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\Components\\Pages\\Home.css",
+              "RelativeToolTip": "Components\\Pages\\Home.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T09:19:59.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileList.razor",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\Components\\FileList.razor",
+              "RelativeDocumentMoniker": "Components\\FileList.razor",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\Components\\FileList.razor",
+              "RelativeToolTip": "Components\\FileList.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T09:19:48.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T07:13:43.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:25:58.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Add.razor",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\Components\\Pages\\Add.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Add.razor",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\Components\\Pages\\Add.razor",
+              "RelativeToolTip": "Components\\Pages\\Add.razor",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAIAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T05:14:16.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CifFileClient.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\Client\\CifFileClient.cs",
+              "RelativeDocumentMoniker": "Client\\CifFileClient.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\Client\\CifFileClient.cs",
+              "RelativeToolTip": "Client\\CifFileClient.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAD4vy8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:11:30.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddCifFile.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\Models\\AddCifFile.cs",
+              "RelativeDocumentMoniker": "Models\\AddCifFile.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\Models\\AddCifFile.cs",
+              "RelativeToolTip": "Models\\AddCifFile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:10:45.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DemoBlazor.csproj",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\DemoBlazor.csproj",
+              "RelativeDocumentMoniker": "DemoBlazor.csproj",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\DemoBlazor.csproj",
+              "RelativeToolTip": "DemoBlazor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-22T05:06:01.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FileClient.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\DemoBlazor\\Client\\FileClient.cs",
+              "RelativeDocumentMoniker": "Client\\FileClient.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\DemoBlazor\\Client\\FileClient.cs",
+              "RelativeToolTip": "Client\\FileClient.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:05:28.498Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\learning\NETCORE\Practice\DateTimeDemo\bin\Debug\net6.0\DateTimeDemo.exe
+C:\learning\NETCORE\Practice\DateTimeDemo\bin\Debug\net6.0\DateTimeDemo.deps.json
+C:\learning\NETCORE\Practice\DateTimeDemo\bin\Debug\net6.0\DateTimeDemo.runtimeconfig.json
+C:\learning\NETCORE\Practice\DateTimeDemo\bin\Debug\net6.0\DateTimeDemo.dll
+C:\learning\NETCORE\Practice\DateTimeDemo\bin\Debug\net6.0\DateTimeDemo.pdb
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\DateTimeDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\DateTimeDemo.AssemblyInfoInputs.cache
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\DateTimeDemo.AssemblyInfo.cs
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\DateTimeDemo.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\DateTimeDemo.dll
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\refint\DateTimeDemo.dll
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\DateTimeDemo.pdb
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\DateTimeDemo.genruntimeconfig.cache
+C:\learning\NETCORE\Practice\DateTimeDemo\obj\Debug\net6.0\ref\DateTimeDemo.dll

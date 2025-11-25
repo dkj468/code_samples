@@ -1,0 +1,14 @@
+C:\learning\NETCORE\Practice\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.exe
+C:\learning\NETCORE\Practice\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.deps.json
+C:\learning\NETCORE\Practice\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.runtimeconfig.json
+C:\learning\NETCORE\Practice\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.dll
+C:\learning\NETCORE\Practice\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.pdb
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.AssemblyInfoInputs.cache
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.AssemblyInfo.cs
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.dll
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\refint\ConsoleApp4.dll
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.pdb
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.genruntimeconfig.cache
+C:\learning\NETCORE\Practice\ConsoleApp4\obj\Debug\net6.0\ref\ConsoleApp4.dll

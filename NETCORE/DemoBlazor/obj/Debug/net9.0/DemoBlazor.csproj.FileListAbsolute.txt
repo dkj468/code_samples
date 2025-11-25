@@ -1,0 +1,6 @@
+C:\learning\NETCORE\DemoBlazor\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\learning\NETCORE\DemoBlazor\obj\Debug\net9.0\DemoBlazor.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\DemoBlazor\obj\Debug\net9.0\DemoBlazor.AssemblyInfoInputs.cache
+C:\learning\NETCORE\DemoBlazor\obj\Debug\net9.0\DemoBlazor.AssemblyInfo.cs
+C:\learning\NETCORE\DemoBlazor\obj\Debug\net9.0\DemoBlazor.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\DemoBlazor\obj\Debug\net9.0\DemoBlazor.MvcApplicationPartsAssemblyInfo.cache

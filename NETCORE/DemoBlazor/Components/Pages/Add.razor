@@ -1,0 +1,150 @@
+﻿@page "/ciffile"
+@page "/ciffile/{id:int}"
+@inject NavigationManager NavigationManager;
+@inject ICifFileClient client;
+@inject IFileClient fileClient;
+@rendermode InteractiveServer
+
+<PageTitle>@PageTitle</PageTitle>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">@PageTitle</h5>
+        <hr class="border-dark border-2">
+        <EditForm Model="@model" onValidSubmit="@HandleValidSubmit" FormName="addCifFileForm">
+            <DataAnnotationsValidator />
+            <ValidationSummary />
+            @if (!Id.HasValue)
+            {
+                <div class="mb-3">
+                    <label class="form-label fs-5 text-dark" for="uploadFile">Upload CIF File</label>
+                    <div class="d-flex gap-3 align-items-center">
+                        <InputFile id="uploadFile" onChange="@HandleFileSelection" class="form-control" @key="InputFileKey" accept=".cif" />
+                        @if (uploadedFile != null)
+                        {
+                            <a role="button" class="btn btn-outline-danger ms-2 align-self-center" @onclick="HandleDeleteFileClick" title="Clear file">
+                                <i class="bi bi-trash"></i>
+                            </a>
+                        }
+
+                    </div>
+                </div>
+            }
+            <div class="mb-3">
+                <label class="form-label fs-5 text-dark" for="fileName">File Name</label>
+                <InputText id="fileName" @bind-Value="model.FileName" class="form-control" place readonly/>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fs-5 text-dark" for="description">Description</label>
+                <InputTextArea id="description" @bind-Value="model.Description" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fs-5 text-dark" for="keywords">Keywords</label>
+                <InputTextArea id="keywords" @bind-Value="model.Keywords" class="form-control" />
+            </div>
+            
+            <br />
+            <div class="mb-3">
+                <button type="submit" class="btn btn-primary">Submit</button>
+                <button type="button" class="btn btn-secondary ms-2" @onclick="@HandleCancelClick">Cancel</button>
+            </div>
+        </EditForm>
+    </div>
+</div>
+
+@code {
+    private IBrowserFile? uploadedFile;
+    private string InputFileKey = Guid.NewGuid().ToString();
+    private string PageTitle => Id.HasValue ? "Edit CIF File" : "Add New CIF File";
+
+    [Parameter]
+    public int? Id { get; set; }
+    [SupplyParameterFromForm]
+    private AddCifFile model { get; set; }
+
+    protected override void OnInitialized()
+    {
+        model = new AddCifFile();
+    }
+
+    protected override void OnParametersSet()
+    {
+        if (Id.HasValue)
+        {
+            var existingCifFile = client.GetCifFileById(Id.Value);            
+            if (existingCifFile != null)
+            {
+                model.FileName = existingCifFile.FileName;
+                model.Description = existingCifFile.Description;
+                model.Keywords = existingCifFile.Keywords;
+                model.FilePath = existingCifFile.FilePath;
+            }
+        }
+    }
+
+    private void DeleteFile()
+    {
+        fileClient.DeleteFile(model.FilePath);
+    }
+
+    private void HandleDeleteFileClick()
+    {
+        // DeleteFile();
+        uploadedFile = null;
+        model.FileName = "";
+        InputFileKey = Guid.NewGuid().ToString();
+
+    }
+
+    private async Task HandleFileUpload()
+    {
+        try
+        {
+            if (uploadedFile is not null)
+            {
+                var filePath = await fileClient.UploadFile(uploadedFile);
+                if (filePath != string.Empty)
+                {
+                    model.FileName = uploadedFile.Name;
+                    model.FilePath = filePath;
+                }
+            }            
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error file uploading - Error {ex.Message}");
+        }
+
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        // process file upload
+        await HandleFileUpload();
+        if (Id.HasValue)
+        {
+            client.UpdateCifFile(Id.Value, model);
+            NavigationManager.NavigateTo("/");
+            return;
+        }              
+        client.AddCifFile(model);
+        NavigationManager.NavigateTo("/");
+    }
+
+    private void HandleCancelClick()
+    {        
+        NavigationManager.NavigateTo("/");
+    }
+
+    private void HandleFileSelection(InputFileChangeEventArgs e)
+    {
+        uploadedFile = e.File;
+        if (uploadedFile is not null)
+        {
+            model.FileName = uploadedFile.Name;
+        }
+    }   
+
+}

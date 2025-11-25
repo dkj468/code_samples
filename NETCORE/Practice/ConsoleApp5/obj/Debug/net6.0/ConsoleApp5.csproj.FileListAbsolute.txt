@@ -1,0 +1,14 @@
+C:\learning\NETCORE\Practice\ConsoleApp5\bin\Debug\net6.0\ConsoleApp5.exe
+C:\learning\NETCORE\Practice\ConsoleApp5\bin\Debug\net6.0\ConsoleApp5.deps.json
+C:\learning\NETCORE\Practice\ConsoleApp5\bin\Debug\net6.0\ConsoleApp5.runtimeconfig.json
+C:\learning\NETCORE\Practice\ConsoleApp5\bin\Debug\net6.0\ConsoleApp5.dll
+C:\learning\NETCORE\Practice\ConsoleApp5\bin\Debug\net6.0\ConsoleApp5.pdb
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\ConsoleApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\ConsoleApp5.AssemblyInfoInputs.cache
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\ConsoleApp5.AssemblyInfo.cs
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\ConsoleApp5.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\ConsoleApp5.dll
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\refint\ConsoleApp5.dll
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\ConsoleApp5.pdb
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\ConsoleApp5.genruntimeconfig.cache
+C:\learning\NETCORE\Practice\ConsoleApp5\obj\Debug\net6.0\ref\ConsoleApp5.dll

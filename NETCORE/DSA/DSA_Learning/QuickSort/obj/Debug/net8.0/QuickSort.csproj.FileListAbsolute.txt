@@ -1,0 +1,14 @@
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\bin\Debug\net8.0\QuickSort.exe
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\bin\Debug\net8.0\QuickSort.deps.json
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\bin\Debug\net8.0\QuickSort.runtimeconfig.json
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\bin\Debug\net8.0\QuickSort.dll
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\bin\Debug\net8.0\QuickSort.pdb
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\QuickSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\QuickSort.AssemblyInfoInputs.cache
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\QuickSort.AssemblyInfo.cs
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\QuickSort.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\QuickSort.dll
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\refint\QuickSort.dll
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\QuickSort.pdb
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\QuickSort.genruntimeconfig.cache
+C:\learning\NETCORE\DSA\DSA_Learning\QuickSort\obj\Debug\net8.0\ref\QuickSort.dll

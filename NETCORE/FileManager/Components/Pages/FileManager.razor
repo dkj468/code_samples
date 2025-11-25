@@ -1,0 +1,120 @@
+﻿@page "/files"
+@inject IFileService FileService
+@inject NavigationManager Navigation
+@using Microsoft.AspNetCore.Components.Forms
+@using global::FileManager.Models
+@using global::FileManager.Services
+
+<h3>File Manager</h3>
+
+<div class="mb-3 d-flex gap-2">
+    <InputFile OnChange="OnInputFileChange" />
+    <input class="form-control w-50" placeholder="Search filename..." @bind="searchTerm" />
+    <select class="form-select w-25" @bind="filterExt">
+        <option value="">All types</option>
+        <option value=".pdf">PDF</option>
+        <option value=".png">PNG</option>
+        <option value=".jpg">JPG/JPEG</option>
+        <option value=".txt">TXT</option>
+        <option value=".csv">CSV</option>
+    </select>
+</div>
+
+@if (!string.IsNullOrEmpty(statusMessage))
+{
+    <div class="alert alert-info">@statusMessage</div>
+}
+
+<table class="table table-sm">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Size</th>
+            <th>Type</th>
+            <th>Uploaded</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var f in filtered)
+        {
+            <tr>
+                <td>@f.Name</td>
+                <td>@FormatSize(f.Size)</td>
+                <td>@f.ContentType</td>
+                <td>@f.UploadedOn.ToLocalTime().ToString("yyyy-MM-dd HH:mm")</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-primary me-1" href="/uploads/@Uri.EscapeDataString(f.Name)" target="_blank">Preview</a>
+                    <a class="btn btn-sm btn-outline-success me-1" href="/uploads/@Uri.EscapeDataString(f.Name)" download>Download</a>
+                    <button class="btn btn-sm btn-outline-danger" @onclick="() => Delete(f.Name)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private IEnumerable<FileItem> files = new List<FileItem>();
+    private IEnumerable<FileItem> filtered = new List<FileItem>();
+    private string searchTerm = string.Empty;
+    private string filterExt = string.Empty;
+    private string statusMessage = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadFiles();
+    }
+
+    private async Task LoadFiles()
+    {
+        files = await FileService.GetFilesAsync();
+        ApplyFilter();
+    }
+
+    private void ApplyFilter()
+    {
+        var query = files;
+        if (!string.IsNullOrWhiteSpace(searchTerm))
+            query = query.Where(f => f.Name.Contains(searchTerm, StringComparison.OrdinalIgnoreCase));
+        if (!string.IsNullOrWhiteSpace(filterExt))
+            query = query.Where(f => Path.GetExtension(f.Name).Equals(filterExt, StringComparison.OrdinalIgnoreCase));
+        filtered = query;
+    }
+
+    private async Task OnInputFileChange(InputFileChangeEventArgs e)
+    {
+        statusMessage = string.Empty;
+        foreach (var file in e.GetMultipleFiles())
+        {
+            try
+            {
+                var saved = await FileService.SaveFileAsync(file);
+                statusMessage = $"Uploaded: {saved.Name} ({FormatSize(saved.Size)})";
+            }
+            catch (Exception ex)
+            {
+                statusMessage = "Upload failed: " + ex.Message;
+            }
+        }
+        await LoadFiles();
+    }
+
+    private async Task Delete(string name)
+    {
+        await FileService.DeleteFileAsync(name);
+        statusMessage = $"Deleted: {name}";
+        await LoadFiles();
+    }
+
+    private string FormatSize(long size)
+    {
+        if (size >= 1_000_000) return (size / 1_000_000D).ToString("0.##") + " MB";
+        if (size >= 1_000) return (size / 1_000D).ToString("0.##") + " KB";
+        return size + " B";
+    }
+
+    private void OnSearchChanged(ChangeEventArgs e)
+    {
+        ApplyFilter();
+    }
+}

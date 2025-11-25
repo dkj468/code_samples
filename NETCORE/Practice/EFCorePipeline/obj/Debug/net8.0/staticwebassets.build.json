@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "iVfVWd5GjRJSjEmV7Kk8oRfNtlb0kOG7XFPqeMNfiow=",
+  "Source": "EFCorePipeline",
+  "BasePath": "_content/EFCorePipeline",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

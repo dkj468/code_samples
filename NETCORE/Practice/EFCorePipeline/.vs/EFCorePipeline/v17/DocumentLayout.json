@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF52B50-F786-4485-B261-D3D06E0EC736}|EFCorePipeline.csproj|c:\\learning\\netcore\\practice\\efcorepipeline\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF52B50-F786-4485-B261-D3D06E0EC736}|EFCorePipeline.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF52B50-F786-4485-B261-D3D06E0EC736}|EFCorePipeline.csproj|c:\\learning\\netcore\\practice\\efcorepipeline\\database\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CF52B50-F786-4485-B261-D3D06E0EC736}|EFCorePipeline.csproj|solutionrelative:database\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF52B50-F786-4485-B261-D3D06E0EC736}|EFCorePipeline.csproj|c:\\learning\\netcore\\practice\\efcorepipeline\\efcorepipeline.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{1CF52B50-F786-4485-B261-D3D06E0EC736}|EFCorePipeline.csproj|solutionrelative:efcorepipeline.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CF52B50-F786-4485-B261-D3D06E0EC736}|EFCorePipeline.csproj|c:\\learning\\netcore\\practice\\efcorepipeline\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1CF52B50-F786-4485-B261-D3D06E0EC736}|EFCorePipeline.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\Database\\DataContext.cs",
+              "RelativeDocumentMoniker": "Database\\DataContext.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\Database\\DataContext.cs",
+              "RelativeToolTip": "Database\\DataContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T12:32:49.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EFCorePipeline",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\EFCorePipeline.csproj",
+              "RelativeDocumentMoniker": "EFCorePipeline.csproj",
+              "ToolTip": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\EFCorePipeline.csproj",
+              "RelativeToolTip": "EFCorePipeline.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-05-06T10:30:41.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-05-06T10:21:56.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\learning\\NETCORE\\Practice\\EFCorePipeline\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-06T09:41:32.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

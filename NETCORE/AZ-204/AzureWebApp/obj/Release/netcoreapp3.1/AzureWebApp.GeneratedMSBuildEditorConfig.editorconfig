@@ -1,0 +1,3 @@
+is_global = true
+build_property.RootNamespace = AzureWebApp
+build_property.ProjectDir = C:\learning\NETCORE\AZ-204\AzureWebApp\

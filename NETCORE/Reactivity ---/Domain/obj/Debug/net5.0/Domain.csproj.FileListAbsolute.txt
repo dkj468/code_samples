@@ -1,0 +1,12 @@
+C:\learning\NETCORE\Reactivity\Domain\bin\Debug\net5.0\Domain.deps.json
+C:\learning\NETCORE\Reactivity\Domain\bin\Debug\net5.0\Domain.dll
+C:\learning\NETCORE\Reactivity\Domain\bin\Debug\net5.0\ref\Domain.dll
+C:\learning\NETCORE\Reactivity\Domain\bin\Debug\net5.0\Domain.pdb
+C:\learning\NETCORE\Reactivity\Domain\obj\Debug\net5.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\Reactivity\Domain\obj\Debug\net5.0\Domain.AssemblyInfoInputs.cache
+C:\learning\NETCORE\Reactivity\Domain\obj\Debug\net5.0\Domain.AssemblyInfo.cs
+C:\learning\NETCORE\Reactivity\Domain\obj\Debug\net5.0\Domain.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\Reactivity\Domain\obj\Debug\net5.0\Domain.dll
+C:\learning\NETCORE\Reactivity\Domain\obj\Debug\net5.0\ref\Domain.dll
+C:\learning\NETCORE\Reactivity\Domain\obj\Debug\net5.0\Domain.pdb
+C:\learning\NETCORE\Reactivity\Domain\obj\Debug\net5.0\Domain.csprojAssemblyReference.cache

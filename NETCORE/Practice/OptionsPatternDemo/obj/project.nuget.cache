@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "9td0Byle9njxROrVgffcHJbxxFIa+ywBsf/cvkam1elxgQGrdfEpg5R3q/xY5+pwKprYj0kcq9tZEZfNCodJxw==",
+  "success": true,
+  "projectFilePath": "C:\\learning\\NETCORE\\Practice\\OptionsPatternDemo\\OptionsPatternDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\deejain\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\deejain\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
+    "C:\\Users\\deejain\\.nuget\\packages\\swashbuckle.aspnetcore\\6.4.0\\swashbuckle.aspnetcore.6.4.0.nupkg.sha512",
+    "C:\\Users\\deejain\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.4.0\\swashbuckle.aspnetcore.swagger.6.4.0.nupkg.sha512",
+    "C:\\Users\\deejain\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.4.0\\swashbuckle.aspnetcore.swaggergen.6.4.0.nupkg.sha512",
+    "C:\\Users\\deejain\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.4.0\\swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}

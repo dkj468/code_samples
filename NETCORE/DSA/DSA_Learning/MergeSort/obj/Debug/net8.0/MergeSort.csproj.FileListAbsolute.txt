@@ -1,0 +1,14 @@
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\bin\Debug\net8.0\MergeSort.exe
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\bin\Debug\net8.0\MergeSort.deps.json
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\bin\Debug\net8.0\MergeSort.runtimeconfig.json
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\bin\Debug\net8.0\MergeSort.dll
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\bin\Debug\net8.0\MergeSort.pdb
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\MergeSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\MergeSort.AssemblyInfoInputs.cache
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\MergeSort.AssemblyInfo.cs
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\MergeSort.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\MergeSort.dll
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\refint\MergeSort.dll
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\MergeSort.pdb
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\MergeSort.genruntimeconfig.cache
+C:\learning\NETCORE\DSA\DSA_Learning\MergeSort\obj\Debug\net8.0\ref\MergeSort.dll

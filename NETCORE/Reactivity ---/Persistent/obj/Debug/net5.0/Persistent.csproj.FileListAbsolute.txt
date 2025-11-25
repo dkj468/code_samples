@@ -1,0 +1,15 @@
+C:\learning\NETCORE\Reactivity\Persistent\bin\Debug\net5.0\Persistent.deps.json
+C:\learning\NETCORE\Reactivity\Persistent\bin\Debug\net5.0\Persistent.dll
+C:\learning\NETCORE\Reactivity\Persistent\bin\Debug\net5.0\ref\Persistent.dll
+C:\learning\NETCORE\Reactivity\Persistent\bin\Debug\net5.0\Persistent.pdb
+C:\learning\NETCORE\Reactivity\Persistent\bin\Debug\net5.0\Domain.dll
+C:\learning\NETCORE\Reactivity\Persistent\bin\Debug\net5.0\Domain.pdb
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\Persistent.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\Persistent.AssemblyInfoInputs.cache
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\Persistent.AssemblyInfo.cs
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\Persistent.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\Persistent.csproj.CopyComplete
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\Persistent.dll
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\ref\Persistent.dll
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\Persistent.pdb
+C:\learning\NETCORE\Reactivity\Persistent\obj\Debug\net5.0\Persistent.csprojAssemblyReference.cache

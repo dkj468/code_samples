@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "cnIxbBGOym9RSSHXClSMLcuC5yvI3L5lHKZD6xMTE0n/LIBlURYdkrCfXXW01Xf+vmox4n8KsZS6wL0JeANaTw==",
+  "success": true,
+  "projectFilePath": "C:\\learning\\NETCORE\\AZ-204\\AzureWebApp\\AzureWebApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\deejain\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.25\\microsoft.netcore.app.host.win-x64.3.1.25.nupkg.sha512"
+  ],
+  "logs": []
+}

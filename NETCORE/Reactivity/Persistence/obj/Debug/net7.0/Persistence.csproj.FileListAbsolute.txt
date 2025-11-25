@@ -1,0 +1,15 @@
+C:\learning\NETCORE\Reactivity\Persistence\bin\Debug\net7.0\Persistence.deps.json
+C:\learning\NETCORE\Reactivity\Persistence\bin\Debug\net7.0\Persistence.dll
+C:\learning\NETCORE\Reactivity\Persistence\bin\Debug\net7.0\Persistence.pdb
+C:\learning\NETCORE\Reactivity\Persistence\bin\Debug\net7.0\Domain.dll
+C:\learning\NETCORE\Reactivity\Persistence\bin\Debug\net7.0\Domain.pdb
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\Persistence.csproj.AssemblyReference.cache
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\Persistence.AssemblyInfoInputs.cache
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\Persistence.AssemblyInfo.cs
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\Persistence.csproj.CoreCompileInputs.cache
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\Persistence.csproj.CopyComplete
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\Persistence.dll
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\refint\Persistence.dll
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\Persistence.pdb
+C:\learning\NETCORE\Reactivity\Persistence\obj\Debug\net7.0\ref\Persistence.dll
